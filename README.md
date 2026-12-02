@@ -1,5 +1,9 @@
 # ConstructSync | Distributed Construction Logistics & Field Synchronization Core
 
+## Live Deployment
+
+- **Deployed App:** [https://sih-one-blond.vercel.app](https://sih-one-blond.vercel.app)
+
 [![Backend](https://img.shields.io/badge/Framework-Django%205.0-emerald.svg)](https://www.djangoproject.com/)
 [![Container](https://img.shields.io/badge/Container-Docker%20%7C%20Compose-blue.svg)](docker-compose.yml)
 [![Companion](https://img.shields.io/badge/Mobile-Android%20Companion-green.svg)](android/)
